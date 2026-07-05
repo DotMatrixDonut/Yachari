@@ -1,0 +1,10 @@
+name: disable-pages-actions
+
+on:
+  workflow_dispatch:
+
+jobs:
+  noop:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "reset"
