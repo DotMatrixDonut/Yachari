@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 40 40">
+  <!-- Generator: Adobe Illustrator 30.0.0, SVG Export Plug-In . SVG Version: 2.1.1 Build 123)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: none;
+      }
+
+      .st0, .st1 {
+        stroke: #6c220b;
+        stroke-miterlimit: 10;
+        stroke-width: 1.1px;
+      }
+
+      .st2 {
+        fill: #ec931b;
+      }
+
+      .st3 {
+        fill: #6c220b;
+      }
+
+      .st1 {
+        fill: #ffd592;
+      }
+    </style>
+  </defs>
+  <g>
+    <path class="st0" d="M35.79,40.29v-17.54c.11-2.24.17-4.64-.95-4.58-1.95.1-2.49.32-3.43.89-.01,0-1.97,2.23-1.43,3.29l-4.92.15-10.74,5.63c-.36.27-1.35,1.09-1.6,2.41-.42,2.25,1.76,3.83,1.9,3.93,2.13.01,4.25.03,6.38.04.4.31,1.98,1.44,4.16,1.35,2.53-.11,4.85-1.82,5.57-4.27"/>
+    <ellipse class="st3" cx="25.38" cy="27.57" rx="1.15" ry=".95"/>
+    <ellipse class="st3" cx="13.38" cy="29.66" rx="1.34" ry=".89"/>
+    <path class="st0" d="M24.23,37.17v2.6"/>
+  </g>
+  <g>
+    <path class="st1" d="M22.37,12.59c0,2.49-1.56,4.66-3.85,5.74v1.67c0,.94-.92,1.69-2.03,1.69h-2.66c-1.11,0-2.03-.76-2.03-1.69v-1.67c-2.29-1.08-3.85-3.25-3.85-5.74,0-3.58,3.23-6.48,7.22-6.48s7.22,2.91,7.22,6.48Z"/>
+    <rect class="st1" x="11.79" y="22.38" width="6.61" height=".9" rx=".44" ry=".44"/>
+    <rect class="st1" x="12.45" y="23.58" width="5.47" height=".77" rx=".38" ry=".38"/>
+  </g>
+  <g>
+    <g id="_x3C_Repetición_radial_x3E_">
+      <rect class="st2" x="5.03" y="10.85" width="1.58" height="4.35" transform="translate(-6.37 20.46) rotate(-97.28)"/>
+    </g>
+    <g id="_x3C_Repetición_radial_x3E_1" data-name="_x3C_Repetición_radial_x3E_">
+      <rect class="st2" x="6.45" y="4.56" width="1.58" height="4.35" transform="translate(-2.34 9.19) rotate(-57.28)"/>
+    </g>
+    <g id="_x3C_Repetición_radial_x3E_2" data-name="_x3C_Repetición_radial_x3E_">
+      <rect class="st2" x="11.59" y=".64" width="1.58" height="4.35" transform="translate(-.28 3.81) rotate(-17.28)"/>
+    </g>
+    <g id="_x3C_Repetición_radial_x3E_3" data-name="_x3C_Repetición_radial_x3E_">
+      <rect class="st2" x="18.04" y=".95" width="1.58" height="4.35" transform="translate(2.67 -7.03) rotate(22.72)"/>
+    </g>
+    <g id="_x3C_Repetición_radial_x3E_4" data-name="_x3C_Repetición_radial_x3E_">
+      <rect class="st2" x="22.79" y="5.33" width="1.58" height="4.35" transform="translate(19.44 -16.89) rotate(62.72)"/>
+    </g>
+    <g id="_x3C_Repetición_radial_x3E_5" data-name="_x3C_Repetición_radial_x3E_">
+      <rect class="st2" x="23.61" y="11.74" width="1.58" height="4.35" transform="translate(43.34 -6.82) rotate(102.72)"/>
+    </g>
+  </g>
+</svg>

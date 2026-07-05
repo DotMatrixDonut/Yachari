@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 40 40">
+  <!-- Generator: Adobe Illustrator 30.0.0, SVG Export Plug-In . SVG Version: 2.1.1 Build 123)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #ffd592;
+        stroke-width: .81px;
+      }
+
+      .st0, .st1, .st2 {
+        stroke-miterlimit: 10;
+      }
+
+      .st0, .st2 {
+        stroke: #6c220b;
+      }
+
+      .st1 {
+        fill: none;
+        stroke: #c57848;
+        stroke-width: 1.12px;
+      }
+
+      .st2 {
+        fill: #fff1dc;
+        stroke-width: 1.08px;
+      }
+    </style>
+  </defs>
+  <polygon class="st2" points="34.73 39.4 6.74 39.4 6.74 .76 26.62 .76 30.92 6.32 34.73 11.5 34.73 39.4"/>
+  <path class="st1" d="M30.12,7.59c1.2.9,1.46,2.58.62,3.77l-6.63,8.37c-3.43,3.63-9.22-.65-6.47-4.78L27.45,2.54c4.43-4.73,11.94.86,8.31,6.18l-7.64,9.62-.67-.47,7.6-9.6c3.01-4.32-2.93-9.04-6.77-5.38l-9.91,12.48c-2.16,3.09,1.97,6.52,4.82,4.09,2.39-2.9,4.74-5.86,7.01-8.85.92-2.1-1.84-3.82-3.45-2.08l-4.42,5.59-.65-.5,4.42-5.61c.99-1.15,2.78-1.33,4.02-.4Z"/>
+  <line class="st0" x1="9.84" y1="29.08" x2="29.62" y2="29.08"/>
+  <line class="st0" x1="9.84" y1="34.69" x2="29.62" y2="34.69"/>
+</svg>

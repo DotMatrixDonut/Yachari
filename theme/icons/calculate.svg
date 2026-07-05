@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 40 40">
+  <!-- Generator: Adobe Illustrator 30.0.0, SVG Export Plug-In . SVG Version: 2.1.1 Build 123)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #fff1dc;
+        stroke: #6c220b;
+        stroke-width: 1.09px;
+      }
+
+      .st0, .st1 {
+        stroke-miterlimit: 10;
+      }
+
+      .st1 {
+        fill: none;
+        stroke: #ec931b;
+        stroke-width: 1.13px;
+      }
+    </style>
+  </defs>
+  <rect class="st0" x=".79" y="1.09" width="17.6" height="17.6" rx="2.44" ry="2.44"/>
+  <rect class="st0" x="22" y="1.09" width="17.6" height="17.6" rx="2.44" ry="2.44"/>
+  <rect class="st0" x=".6" y="21.43" width="17.6" height="17.6" rx="2.44" ry="2.44"/>
+  <rect class="st0" x="21.81" y="21.43" width="17.6" height="17.6" rx="2.44" ry="2.44"/>
+  <line class="st1" x1="9.73" y1="3.33" x2="9.73" y2="15.78"/>
+  <line class="st1" x1="15.95" y1="9.56" x2="3.5" y2="9.56"/>
+  <g>
+    <line class="st1" x1="35.28" y1="6" x2="26.47" y2="14.81"/>
+    <line class="st1" x1="35.28" y1="14.81" x2="26.47" y2="6"/>
+  </g>
+  <line class="st1" x1="4.35" y1="30.03" x2="14.47" y2="30.03"/>
+  <line class="st1" x1="25.23" y1="28.34" x2="36.79" y2="28.34"/>
+  <line class="st1" x1="25.26" y1="31.9" x2="36.82" y2="31.9"/>
+</svg>

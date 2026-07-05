@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 40 40">
+  <!-- Generator: Adobe Illustrator 30.0.0, SVG Export Plug-In . SVG Version: 2.1.1 Build 123)  -->
+  <defs>
+    <style>
+      .st0 {
+        stroke: #ec931b;
+        stroke-width: 1.06px;
+      }
+
+      .st0, .st1, .st2, .st3, .st4 {
+        stroke-miterlimit: 10;
+      }
+
+      .st0, .st2, .st4 {
+        fill: none;
+      }
+
+      .st1 {
+        fill: #fff1dc;
+      }
+
+      .st1, .st2 {
+        stroke-width: 1.03px;
+      }
+
+      .st1, .st2, .st3 {
+        stroke: #6c220b;
+      }
+
+      .st3 {
+        fill: #ffd592;
+        stroke-width: .77px;
+      }
+
+      .st4 {
+        stroke: url(#Degradado_sin_nombre_19);
+        stroke-width: 2.82px;
+      }
+    </style>
+    <linearGradient id="Degradado_sin_nombre_19" data-name="Degradado sin nombre 19" x1="19.17" y1="2.32" x2="19.17" y2="2.32" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffef26"/>
+      <stop offset=".01" stop-color="#fee921"/>
+      <stop offset=".07" stop-color="#fdd70e"/>
+      <stop offset=".13" stop-color="#fdcb03"/>
+      <stop offset=".19" stop-color="#fdc800"/>
+      <stop offset=".27" stop-color="#fbbb06"/>
+      <stop offset=".61" stop-color="#e95f32"/>
+    </linearGradient>
+  </defs>
+  <ellipse class="st0" cx="19.85" cy="19.99" rx="18.49" ry="19.23"/>
+  <ellipse class="st1" cx="19.85" cy="19.99" rx="8.05" ry="8.37"/>
+  <line class="st2" x1="13.76" y1="20.36" x2="18.31" y2="20.36"/>
+  <line class="st2" x1="21.31" y1="20.36" x2="25.86" y2="20.36"/>
+  <path class="st4" d="M19.17,2.32"/>
+  <g>
+    <g id="_x3C_Repetición_radial_x3E_">
+      <polygon class="st3" points="28.19 8.51 26.55 12.04 21.66 9.61 23.3 6.09 24.05 6.45 25.19 3.98 25.74 4.25 26.88 1.79 29.33 3 28.19 5.46 28.61 5.67 27.46 8.15 28.19 8.51"/>
+    </g>
+    <g id="_x3C_Repetición_radial_x3E_1" data-name="_x3C_Repetición_radial_x3E_">
+      <polygon class="st3" points="34.04 19.61 30.24 20.46 29.19 15.11 32.99 14.26 33.15 15.08 35.81 14.48 35.93 15.08 38.57 14.49 39.1 17.16 36.45 17.76 36.54 18.22 33.88 18.81 34.04 19.61"/>
+    </g>
+    <g id="_x3C_Repetición_radial_x3E_2" data-name="_x3C_Repetición_radial_x3E_">
+      <polygon class="st3" points="28.79 31.02 25.81 28.52 29.41 24.43 32.4 26.92 31.85 27.55 33.94 29.29 33.53 29.75 35.62 31.49 33.81 33.54 31.73 31.8 31.42 32.15 29.33 30.4 28.79 31.02"/>
+    </g>
+    <g id="_x3C_Repetición_radial_x3E_3" data-name="_x3C_Repetición_radial_x3E_">
+      <polygon class="st3" points="16.55 33.79 16.71 29.91 22.15 30.27 21.99 34.16 21.16 34.1 21.05 36.83 20.44 36.79 20.32 39.5 17.6 39.31 17.72 36.61 17.25 36.57 17.36 33.85 16.55 33.79"/>
+    </g>
+    <g id="_x3C_Repetición_radial_x3E_4" data-name="_x3C_Repetición_radial_x3E_">
+      <polygon class="st3" points="6.89 25.77 10.07 23.53 13.1 28.08 9.91 30.31 9.45 29.62 7.22 31.19 6.88 30.68 4.67 32.24 3.15 29.97 5.37 28.41 5.11 28.02 7.34 26.45 6.89 25.77"/>
+    </g>
+    <g id="_x3C_Repetición_radial_x3E_5" data-name="_x3C_Repetición_radial_x3E_">
+      <polygon class="st3" points="7.38 13.23 11.09 14.39 9.33 19.55 5.62 18.39 5.88 17.6 3.28 16.79 3.48 16.21 .89 15.4 1.77 12.82 4.36 13.63 4.51 13.18 7.11 14 7.38 13.23"/>
+    </g>
+    <g id="_x3C_Repetición_radial_x3E_6" data-name="_x3C_Repetición_radial_x3E_">
+      <polygon class="st3" points="17.63 5.98 18.96 9.63 13.79 11.37 12.46 7.72 13.25 7.45 12.31 4.89 12.89 4.7 11.95 2.15 14.54 1.28 15.47 3.83 15.92 3.67 16.85 6.24 17.63 5.98"/>
+    </g>
+  </g>
+</svg>

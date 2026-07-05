@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 40 40">
+  <!-- Generator: Adobe Illustrator 30.0.0, SVG Export Plug-In . SVG Version: 2.1.1 Build 123)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #ffd592;
+      }
+
+      .st0, .st1 {
+        stroke: #6c220b;
+        stroke-width: 1.02px;
+      }
+
+      .st0, .st1, .st2 {
+        stroke-miterlimit: 10;
+      }
+
+      .st1, .st2 {
+        fill: none;
+      }
+
+      .st2 {
+        stroke: #ec931b;
+        stroke-width: 1.05px;
+      }
+    </style>
+  </defs>
+  <line class="st1" x1="12.31" y1="22.91" x2="26.34" y2="30.55"/>
+  <line class="st1" x1="13.68" y1="16.38" x2="26.34" y2="10.27"/>
+  <ellipse class="st2" cx="32.47" cy="7.53" rx="6.76" ry="6.56"/>
+  <ellipse class="st2" cx="32.71" cy="32.72" rx="6.76" ry="6.56"/>
+  <ellipse class="st2" cx="7.52" cy="19.07" rx="6.76" ry="6.56"/>
+  <ellipse class="st0" cx="7.46" cy="19.12" rx="3.9" ry="3.78"/>
+  <ellipse class="st0" cx="32.26" cy="7.52" rx="3.9" ry="3.78"/>
+  <ellipse class="st0" cx="32.77" cy="32.78" rx="3.9" ry="3.78"/>
+</svg>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 40 40">
+  <!-- Generator: Adobe Illustrator 30.0.0, SVG Export Plug-In . SVG Version: 2.1.1 Build 123)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #ec931b;
+      }
+
+      .st1 {
+        fill: none;
+      }
+
+      .st1, .st2 {
+        stroke: #6c220b;
+        stroke-miterlimit: 10;
+        stroke-width: 1.06px;
+      }
+
+      .st2 {
+        fill: #fff1dc;
+      }
+    </style>
+  </defs>
+  <path class="st2" d="M25.15,39.42H3.06c-.71,0-1.3-.77-1.3-1.7V14.98c0-.94,8.6-12.16,9.32-12.16h14.08c.71,0,1.3.77,1.3,1.7v5.08c0,3.39,0,6.78,0,10.18,0,5.98,0,11.96,0,17.94,0,.1.05.71-1.3,1.7Z"/>
+  <polyline class="st1" points="13.57 18.72 6.38 18.72 6.38 33.86 17.73 33.86 17.73 23.47 10.34 23.47 10.34 30.74"/>
+  <polygon class="st0" points="22.93 9.89 39.55 .31 34.94 18.72 30.13 21.65 28.41 15.14 26.6 23.58 20.46 23.78 27.91 13.94 22.86 19.47 15 28.63 12.71 29.85 19.83 21.25 22.93 9.89"/>
+</svg>

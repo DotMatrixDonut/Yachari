@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 40 40">
+  <!-- Generator: Adobe Illustrator 30.0.0, SVG Export Plug-In . SVG Version: 2.1.1 Build 123)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #ec931b;
+        stroke-width: 1.11px;
+      }
+
+      .st0, .st1 {
+        stroke: #c57848;
+        stroke-miterlimit: 10;
+      }
+
+      .st1 {
+        fill: none;
+        stroke-width: 2.22px;
+      }
+    </style>
+  </defs>
+  <path class="st1" d="M1.83,36.11C8.08,24.9,14.32,13.68,20.57,2.47c5.95,11.19,11.9,22.39,17.84,33.58l-36.58.06Z"/>
+  <line class="st1" x1="20.44" y1="11.01" x2="20.44" y2="27.29"/>
+  <rect class="st0" x="18.15" y="29.1" width="4.26" height="3.5"/>
+</svg>
