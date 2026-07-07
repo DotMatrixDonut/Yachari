@@ -105,11 +105,11 @@ body.exe-scorm .package-title,
 body.exe-ims .package-title,
 body.exe-epub .package-title{
     position: absolute;
-    top: 18px;
+    top: 15px;
     left: 0;
     font-weight: normal;
     font-size: .95em;
-    color: #6c220b; /*posible color del titulo del curso scorn*/
+    color: #DDD;
     padding-left: 32px;
 }
 
@@ -244,7 +244,7 @@ body.exe-export {
     font-weight: 400;
     color: #6c220b; /*para el texto principal*/
     /*background-color: #f4f4f4; /*color del fondo general. le dejo en f4f4f4*/
-    background: url(img/fondoyachari.png);
+    background: url(img/fondoyachari.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
